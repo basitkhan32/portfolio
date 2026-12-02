@@ -1,29 +1,20 @@
 import type { Metadata } from "next";
-import { Inter } from "next/font/google";
 import "./globals.css";
 
-const inter = Inter({ subsets: ["latin"] });
+const title = "Abdul Basit Khan | DevOps & Site Reliability Engineer";
+const description =
+  "DevOps and Site Reliability Engineer with 4+ years of experience building and operating cloud infrastructure on AWS, Google Cloud, and Azure.";
 
 export const metadata: Metadata = {
-  title: "Abdul Basit Khan — DevOps & Cloud Engineer",
-  description:
-    "Certified DevOps & Cloud Engineer with 3+ years of experience on AWS, GCP, and Azure. Specialising in Kubernetes, Terraform, CI/CD, GitOps, and observability.",
-  openGraph: {
-    title: "Abdul Basit Khan — DevOps & Cloud Engineer",
-    description:
-      "AWS · Kubernetes · Terraform · GitOps · Observability. Open to freelance & contract engagements.",
-    type: "website",
-  },
+  title,
+  description,
+  openGraph: { title, description, type: "website" },
 };
 
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en">
-      <body className={inter.className}>{children}</body>
+      <body>{children}</body>
     </html>
   );
 }
